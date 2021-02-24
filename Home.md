@@ -2,6 +2,8 @@ Welcome to the Veteran Legacy resource pack wiki!
 
 Not much here. This pack is for personal use only. 
 
+Current version: MCVL [1.16.5] v1.0
+
 Planned future additions:
 - Stripped log sounds to match regular wood sound
 - Copper ingot and block retexture fixes
